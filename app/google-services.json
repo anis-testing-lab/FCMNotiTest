@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1006864365663",
+    "project_id": "fcm-playground-magika",
+    "storage_bucket": "fcm-playground-magika.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006864365663:android:03e3ab18de27a911b583ea",
+        "android_client_info": {
+          "package_name": "com.example.fcm_noti_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu3mIGfYNTwXSb1KcZJM5Y-GdrILrbz0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,21 @@
+package com.example.fcm_noti_test
+
+import android.util.Log
+import com.google.firebase.messaging.FirebaseMessagingService
+import com.google.firebase.messaging.RemoteMessage
+
+class MyFirebaseMessagingService : FirebaseMessagingService() {
+
+    override fun onNewToken(token: String) {
+        super.onNewToken(token)
+        Log.d("FCM_TOKEN", "New token: $token")
+        // This is your device token - copy it!
+    }
+
+    override fun onMessageReceived(message: RemoteMessage) {
+        super.onMessageReceived(message)
+        Log.d("FCM_MESSAGE", "From: ${message.from}")
+        Log.d("FCM_MESSAGE", "Title: ${message.notification?.title}")
+        Log.d("FCM_MESSAGE", "Body: ${message.notification?.body}")
+    }
+}
